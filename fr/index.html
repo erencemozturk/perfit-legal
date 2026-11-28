@@ -81,7 +81,7 @@
 <header>
   <p class="brand">PerFIT</p>
   <h1>Politique de confidentialité et conditions d'utilisation</h1>
-  <p class="meta">Date d'entrée en vigueur : <span class="fill">4 septembre 2026</span> · Dernière mise à jour : <span class="fill">28 octobre 2026</span></p>
+  <p class="meta">Date d'entrée en vigueur : <span class="fill">4 septembre 2026</span> · Dernière mise à jour : <span class="fill">28 novembre 2026</span></p>
 </header>
 
 <div class="callout">
@@ -208,6 +208,11 @@ et pour toute demande décrite en 2.8.</p>
     <td>Tu les ajoutes, facultativement, dans le Suivi corporel, après avoir donné ton consentement explicite distinct</td>
   </tr>
   <tr>
+    <td>Données de la connexion à Santé</td>
+    <td>Avec les autorisations que tu accordes, le résumé de la fréquence cardiaque moyenne et maximale et de l'énergie active (kcal) pendant la séance, lu depuis Apple Santé ou Health Connect ; et l'écriture par PerFIT de tes séances et du poids saisi dans le Suivi corporel dans Apple Santé / Health Connect</td>
+    <td>Tu la connectes toi-même ; tu peux retirer les autorisations dans les réglages du système à tout moment</td>
+  </tr>
+  <tr>
     <td>Données de séance</td>
     <td>Exercices, enregistrements de séries/répétitions/poids, durée et date de la séance, records personnels, programmes</td>
     <td>Tu les enregistres en utilisant l'application</td>
@@ -237,6 +242,11 @@ et pour toute demande décrite en 2.8.</p>
     <td>Le jeton de notification de ton appareil et le type d'appareil, tes préférences de notification (Notifications sociales, Offres et bons plans). Une notification qui t'est envoyée contient le nom d'affichage de la personne qui a effectué l'action et, le cas échéant, le nom du plan qu'elle a envoyé.</td>
     <td>Créées automatiquement lorsque tu autorises les notifications ; c'est toi qui choisis les préférences</td>
   </tr>
+  <tr>
+    <td>Données du Score physique</td>
+    <td>La photo du corps que tu ajoutes pour le Score physique et sa copie recadrée sans ton visage sur ton appareil, les mesures corporelles et le poids que tu saisis, les points du squelette tirés de la photo, les scores calculés ; et, seulement si tu donnes en plus ton accord, une copie de recherche (photo visage compris et mesures, sous identifiant pseudonyme)</td>
+    <td>Tu l'ajoutes dans le Score physique, de façon facultative, après avoir donné ton consentement explicite ; réservé aux personnes de 18 ans ou plus</td>
+  </tr>
 </table>
 
 <p><strong>Accès aux ressources de l'appareil et textes saisis dans l'application :</strong> PerFIT n'accède ni à ta position précise/GPS, ni aux contacts de ton appareil, ni aux journaux d'appels, ni au contenu de tes boîtes SMS ou e-mail. Lorsque Google Analytics est activé, une zone géographique approximative dérivée de l'adresse IP peut être traitée. Pour envoyer les notifications personnelles aux heures locales, l'identifiant de fuseau horaire IANA du système d'exploitation est enregistré dans la fiche de l'appareil avec le jeton de notification. Les textes que tu saisis dans les commentaires du coach et les offres de programme sont envoyés à Firebase pour fournir ces fonctions et peuvent être vus par les utilisateurs concernés. Aujourd'hui, l'application n'affiche aucune publicité, ne collecte aucun identifiant publicitaire et ne partage aucune donnée personnelle avec qui que ce soit à des fins publicitaires (détails : 2.4, « Publicité et partenariats »).</p>
@@ -246,7 +256,7 @@ serveurs afin de pouvoir apparaître sur tes autres appareils avec ton compte ;
 elle est visible par les amis que tu as acceptés et par ton coach associé.
 <strong>Les images d'exercice que tu ajoutes toi-même</strong> restent uniquement
 dans le stockage de ton appareil et ne sont pas téléversées sur nos serveurs.
-<strong>Tes photos de séance et du Suivi corporel :</strong> nous accédons à ton appareil photo et à tes photos uniquement lorsque tu choisis d'ajouter une photo à une séance ou au Suivi corporel. La photo que tu ajoutes reste dans le stockage de ton appareil, rattachée à cette séance ou à cette entrée du Suivi corporel ; si tu es connecté·e à un compte et que « Sauvegarde des photos » est activée dans les réglages (c'est le cas par défaut), elle est en plus sauvegardée dans ton compte, pour la retrouver si tu changes de téléphone. La sauvegarde est stockée de façon chiffrée sur des serveurs Google Cloud (Firebase Storage) dans l'UE (région <code>europe-west1</code>) ; toi seul·e y as accès, tes amis, ton coach et les autres utilisateurs ne peuvent pas voir ces photos, et la photo n'est partagée avec personne ; les comparaisons de photos du Suivi corporel se font uniquement sur ton appareil. Avant l'envoi, toutes les métadonnées EXIF de la photo, y compris la localisation, sont supprimées. Tu peux désactiver la sauvegarde à tout moment dans les réglages ; cela arrête les nouveaux envois sans supprimer les photos déjà dans le cloud — tu peux les supprimer séparément avec « Supprimer les photos du cloud ». Lorsque tu supprimes la photo, la séance ou l'entrée du Suivi corporel, sa copie sauvegardée dans le cloud est supprimée lorsque la suppression est synchronisée avec succès ; l'enregistrement technique sur le serveur qui indique que la photo est supprimée suit le calendrier de conservation de la section 2.6. Lorsque tu supprimes ton compte, toutes tes sauvegardes de photos sont supprimées. Sans compte (mode invité), la photo reste uniquement sur ton appareil ; elle n'est sauvegardée qu'une fois que tu crées un compte et que tu y transfères tes séances. Si la sauvegarde de ton téléphone est activée (sauvegarde iCloud ou Google), la photo peut aussi être incluse dans cette sauvegarde. Lorsque tu envoies toi-même une carte de partage
+<strong>Tes photos de séance, de corps et de physique :</strong> Nous accédons à ton appareil photo et à tes photos uniquement lorsque tu choisis d'ajouter une photo à une séance, au Suivi corporel ou au Score physique. Les photos de séance, de corps et de physique que tu prends dans l'app sont stockées sur ton téléphone et, liées à ton compte, de façon chiffrée sur les serveurs de PerFIT (Google Cloud, UE, <code>europe-west1</code>) ; toi seul·e y as accès. Pour le Score physique, la photo est notée par un modèle d'image de Google Cloud (UE) à partir d'une copie recadrée sans ton visage sur ton appareil ; elle n'y est pas stockée et ne sert pas à entraîner le modèle, et la photo n'est ni partagée avec d'autres tiers, ni vendue, ni utilisée pour la publicité ou le marketing. Si tu donnes en plus ton accord, ta photo (visage compris) et les mesures qui en sont tirées sont examinées au sein de PerFIT sous un identifiant pseudonyme pour améliorer la notation et nos modèles d'image ; cet accord est facultatif, peut être retiré dans Paramètres › Photos, et le retirer supprime les copies, mais elles ne peuvent pas être retirées d'un modèle déjà entraîné jusqu'à ce jour. Les copies de recherche sont supprimées au plus tard après 24 mois, et immédiatement quand ton compte est supprimé. Tu peux désactiver la sauvegarde dans Paramètres et supprimer tes photos dans le cloud. Les comparaisons de photos du Suivi corporel se font uniquement sur ton appareil. Avant l'envoi, toutes les métadonnées EXIF de la photo, y compris la localisation, sont supprimées. La sauvegarde est activée par défaut quand tu es connecté·e à un compte ; la désactiver arrête les nouveaux envois sans supprimer les photos déjà dans le cloud — tu peux les supprimer séparément avec « Supprimer les photos du cloud ». Lorsque tu supprimes la photo, la séance ou l'entrée du Suivi corporel, sa copie sauvegardée dans le cloud est supprimée lorsque la suppression est synchronisée avec succès ; l'enregistrement technique sur le serveur qui indique que la photo est supprimée suit le calendrier de conservation de la section 2.6. Lorsque tu supprimes ton compte, toutes tes sauvegardes de photos sont supprimées. Sans compte (mode invité), la photo reste uniquement sur ton appareil ; elle n'est sauvegardée qu'une fois que tu crées un compte et que tu y transfères tes séances. Si la sauvegarde de ton téléphone est activée (sauvegarde iCloud ou Google), la photo peut aussi être incluse dans cette sauvegarde. Lorsque tu envoies toi-même une carte de partage
 vers Instagram ou une autre application, cette image est soumise aux conditions
 de l'application vers laquelle tu l'envoies.</p>
 
@@ -310,6 +320,11 @@ et au titre du RGPD.</p>
     <td><strong>Ton consentement explicite</strong> (art. 9.2.a et 6.1.a) — demandé séparément avant la première saisie ; retrait dans Paramètres → Confidentialité → « Consentement du suivi corporel »</td>
   </tr>
   <tr>
+    <td>Sauvegarder dans ton compte les résumés de fréquence cardiaque et d'énergie active et les restaurer quand tu changes de téléphone</td>
+    <td><strong>Ton consentement explicite distinct</strong> (KVKK, art. 6) — demandé une fois, sur un seul écran, lors de la connexion à Santé ; si tu refuses, les résumés restent uniquement sur ton appareil ; retrait avec l'interrupteur « Sauvegarder les résumés dans mon compte » sur la page de la connexion à Santé</td>
+    <td><strong>Ton consentement explicite</strong> (art. 9.2.a et 6.1.a) — demandé une fois, sur un seul écran, lors de la connexion à Santé ; si tu refuses, les résumés restent uniquement sur ton appareil ; retrait avec l'interrupteur « Sauvegarder les résumés dans mon compte » sur la page de la connexion à Santé</td>
+  </tr>
+  <tr>
     <td>Établir des liens d'amitié et partager ta progression</td>
     <td><strong>Ton consentement explicite</strong> — c'est toi qui envoies et acceptes la demande de lien</td>
     <td><strong>Ton consentement</strong> (art. 6.1.a) — c'est toi qui envoies et acceptes la demande de lien</td>
@@ -345,7 +360,19 @@ et au titre du RGPD.</p>
     <td>Obligation légale (art. 5/2-ç), constatation, exercice ou protection d'un droit (art. 5/2-e)</td>
     <td>Obligation légale (art. 6.1.c) ; constatation, exercice ou défense de droits en justice (art. 6.1.f)</td>
   </tr>
+  <tr>
+    <td>Calcul du Score physique et sauvegarde de la photo, des mesures et des scores dans ton compte</td>
+    <td>Exécution du contrat (KVKK, art. 5/2-c) et ton <strong>consentement explicite distinct</strong> (KVKK, art. 6) — demandé avant la première photo ; si tu ne le donnes pas, le Score physique est indisponible et le reste de l'app fonctionne</td>
+    <td>Art. 6, par. 1, point b (contrat) et art. 9, par. 2, point a (consentement explicite)</td>
+  </tr>
+  <tr>
+    <td>Examen de la photo (visage compris) et des mesures au sein de PerFIT sous identifiant pseudonyme pour améliorer la notation et nos modèles d'image</td>
+    <td><strong>Ton consentement explicite distinct et facultatif</strong> (KVKK, art. 6) — non coché par défaut ; tu peux le retirer dans Paramètres › Photos. Le retirer supprime les copies, mais elles ne peuvent pas être retirées d'un modèle déjà entraîné jusqu'à ce jour</td>
+    <td>Art. 9, par. 2, point a (consentement explicite) et art. 6, par. 1, point a</td>
+  </tr>
 </table>
+
+<p><strong>À propos des données du Score physique.</strong> Le Score physique affiche d'abord un écran d'information ; il informe seulement et se ferme avec « Compris ». Le consentement explicite est recueilli sur un écran distinct, avec deux cases séparées, décochées au départ et formulées chacune « Je consens explicitement à ce que … » : (1) la notation de la photo du corps et sa conservation dans ton compte (nécessaire au fonctionnement de la fonction ; la copie recadrée sans ton visage sur ton appareil est envoyée pour notation au modèle d'image de Google Cloud dans l'UE, notre prestataire qui agit pour notre compte) et (2) l'examen de la photo (visage compris) et des mesures au sein de PerFIT sous identifiant pseudonyme pour améliorer la notation et nos modèles d'image (facultatif). Quand tu retires le second consentement, les copies de recherche sont supprimées ; elles ne peuvent toutefois pas être retirées d'un modèle déjà entraîné jusqu'à ce jour. Le score est une estimation d'apparence, pas une mesure de santé.</p>
 
 <p>Lorsque nous nous fondons sur l'intérêt légitime, notre intérêt consiste à
 faire fonctionner, sécuriser et améliorer l'application ; tu peux t'opposer à ce
@@ -366,6 +393,7 @@ traitements effectués auparavant.</p>
   les Paramètres, ces informations sont supprimées et le partage avec ton coach
   prend fin. Tes informations sur les blessures ne sont jamais partagées avec les
   coachs. Le <strong>Suivi corporel</strong> (poids, mesures corporelles et photos du corps) fait l'objet d'un consentement explicite distinct (KVKK, art. 6 ; RGPD, art. 9.2.a), demandé avant ta première saisie ; si tu refuses, rien n'est enregistré et toutes les autres fonctions de l'application continuent de fonctionner. Tu peux retirer ce consentement à tout moment dans Paramètres → Confidentialité → « Consentement du suivi corporel » ; tes données du Suivi corporel sont alors supprimées de cet appareil et de ton compte (photos sauvegardées comprises), et de tes autres appareils lors de leur synchronisation. Si tu es hors ligne, la suppression dans ton compte est retentée à la prochaine synchronisation de cet appareil, tant que tu es connecté à ce compte, et peut être retardée jusque-là. Ce consentement est distinct du consentement relatif aux blessures, à la taille et au poids ci-dessus et ne l'affecte pas. Le dernier poids saisi dans le Suivi corporel met aussi à jour ton poids de profil ; si tu retires ton consentement au Suivi corporel, cette valeur est également supprimée, sauf si tu as donné le consentement relatif aux blessures, à la taille et au poids : elle reste alors sous ce consentement.</p>
+  <p><strong>À propos des données de la connexion à Santé.</strong> Se connecter à Apple Santé ou à Health Connect est facultatif et ne nécessite pas de compte. Lors de la connexion, PerFIT, uniquement avec les autorisations que tu accordes, (1) écrit tes séances terminées comme « Renforcement musculaire » et le poids saisi dans le Suivi corporel dans Apple Santé / Health Connect, et (2) lit le résumé de la fréquence cardiaque moyenne et maximale et de l'énergie active (kcal) pendant ta séance. Les valeurs lues sont d'abord stockées uniquement sur ton appareil. Si tu es connecté avec un compte, un consentement explicite distinct (KVKK, art. 6 ; RGPD, art. 9.2.a) est demandé une fois, sur un seul écran, lors de la connexion à Santé : si tu acceptes, tes résumés de fréquence cardiaque et de calories sont sauvegardés dans ton compte dans l'UE (<code>europe-west1</code>) et reviennent quand tu changes de téléphone. Seul toi peux voir ces résumés ; tes amis, ton coach et les autres utilisateurs ne le peuvent pas, ils ne sont pas ajoutés à l'enregistrement de la séance, ne sont utilisés ni pour la publicité ni pour l'analyse et ne sont pas partagés avec des tiers. Si tu refuses, les résumés restent uniquement sur ton appareil et la connexion fonctionne de la même façon. Tu peux retirer ce consentement à tout moment avec l'interrupteur « Sauvegarder les résumés dans mon compte » de la page de la connexion à Santé ; lors du retrait, les résumés dans le cloud sont supprimés (les résumés de ton appareil restent et la sauvegarde s'arrête sur tes autres appareils). Ce consentement est distinct de ton consentement au Suivi corporel et de tes autres consentements. Nous n'importons pas ton poids depuis Apple Santé ou Health Connect dans PerFIT. Les enregistrements que PerFIT a écrits dans Santé y restent même si tu te déconnectes ; tu peux les supprimer dans l'app Santé. En usage invité, aucun résumé de santé n'est envoyé dans le cloud.</p>
 </div>
 
 <h3>2.4 Destinataires et prestataires de services</h3>
@@ -397,6 +425,11 @@ boutiques d'applications, qui agissent pour leur propre compte :</p>
     <td>RevenueCat, Inc. (États-Unis)</td>
     <td>Vérification et synchronisation de l'état de ton abonnement</td>
     <td>Identifiant de ton compte PerFIT (pseudonyme ; avant la connexion, un identifiant anonyme aléatoire), données de transaction/reçu de la boutique et état de l'abonnement ; ton adresse e-mail n'est pas transmise à RevenueCat</td>
+  </tr>
+  <tr>
+    <td>Google Cloud (modèle d'image, UE)</td>
+    <td>Notation d'image pour le Score physique</td>
+    <td>Copie de la photo recadrée sans ton visage sur ton appareil ; non stockée sur place et non utilisée pour entraîner le modèle. Aucun autre tiers ne la reçoit</td>
   </tr>
 </table>
 
@@ -451,12 +484,15 @@ garanties à l'adresse indiquée en 2.1.</p>
 
 <p>L'utilisation avec un compte nécessite un transfert vers Firebase ; si tu ne le souhaites pas, tu peux utiliser le <strong>mode invité</strong>. Les enregistrements de séance et de profil sauvegardés dans ce mode ne sont pas synchronisés avec un compte PerFIT. Lorsque la mesure d'audience est activée, des événements récapitulatifs comme la durée de la séance et le nombre de séries peuvent être traités sans identifiant utilisateur Firebase, avec des identifiants d'installation/d'appareil Analytics et une zone géographique approximative dérivée de l'adresse IP. Selon les réglages de notification, un jeton FCM ainsi que des journaux d'erreurs et de plantages peuvent aussi être envoyés. RevenueCat utilise un identifiant anonyme aléatoire pour vérifier l'état de l'abonnement. Ces identifiants techniques ne sont ni ton nom ni ton adresse e-mail, mais cela ne signifie pas que les données ne sont liées à aucun identifiant.</p>
 
+<p>Pour le Score physique, la copie recadrée sans ton visage sur ton appareil est envoyée pour notation à un modèle d'image de Google Cloud dans l'UE ; ce transfert hors de Turquie repose lui aussi sur les clauses contractuelles types décrites plus haut. La copie n'y est pas stockée et ne sert pas à entraîner le modèle ; la photo n'est ni partagée avec d'autres tiers, ni vendue, ni utilisée pour la publicité ou le marketing.</p>
+
 <h3 id="hesap-silme">2.6 Durée de conservation et suppression de ton compte</h3>
 
 <ul>
   <li>Tes données sont conservées <strong>tant que ton compte est ouvert.</strong></li>
   <li><strong>Les enregistrements que tu supprimes</strong> (séances, mesures corporelles et ajustements du Programme intelligent ; les fichiers photo suivent la règle ci-dessous) sont immédiatement retirés des listes visibles sur ton appareil ; un export de données ne contient pas les enregistrements supprimés. L'enregistrement serveur de ton compte entre dans une période de conservation de 30 jours pour la synchronisation. La politique de PerFIT prévoit sa suppression physique à l'issue de cette période. Le nettoyage permanent automatique de ces enregistrements n'est pas actif actuellement ; la conservation peut donc se prolonger jusqu'à la suppression de l'enregistrement. Pour demander une suppression, contacte-nous à l'adresse indiquée en 2.1 ; nous ne promettons ni nettoyage automatique ni délai fixe d'achèvement.</li>
   <li><strong>Tes données du Suivi corporel</strong> (photos sauvegardées comprises) sont conservées jusqu'à ce que tu retires ton consentement au Suivi corporel ou supprimes l'entrée ; le retrait lance leur suppression de ton appareil et de ton compte. Les copies dans le cloud de <strong>tes photos de séance et du Suivi corporel sauvegardées</strong> sont supprimées lorsque la suppression de la photo, de la séance ou de l'entrée est correctement synchronisée ; l'enregistrement technique du serveur qui marque la photo comme supprimée suit la politique de 30 jours ci-dessus. La suppression du compte lance la suppression des sauvegardes de photos ; la politique de PerFIT prévoit de l'achever dans un délai de 30 jours. Une erreur technique ou une nouvelle tentative peut prolonger ce délai ; dans ce cas, contacte-nous à l'adresse indiquée en 2.1.</li>
+  <li><strong>Tes résumés de fréquence cardiaque et de calories de la connexion à Santé</strong> (s'ils sont sauvegardés dans ton compte) sont conservés jusqu'à ce que tu retires ton consentement, supprimes la séance ou supprimes ton compte ; lors du retrait du consentement, les résumés dans le cloud sont supprimés, et lors de la suppression d'une séance, les valeurs de son résumé sont supprimées du cloud (il ne reste qu'un marqueur de suppression sans valeurs, qui suit la politique de 30 jours ci-dessus).</li>
   <li>Lorsque tu supprimes ton compte, la suppression de tes données de profil, de séance et de liens commence ; la politique de PerFIT prévoit d'achever la suppression définitive <strong>dans un délai de 30 jours.</strong> Une erreur technique ou une nouvelle tentative peut prolonger ce délai ; dans ce cas, contacte-nous à l'adresse indiquée en 2.1.</li>
   <li><strong>Enregistrement RevenueCat :</strong> supprimer ton compte PerFIT dans l'application déconnecte du compte l'identité du SDK RevenueCat sur cet appareil ; cela ne supprime pas automatiquement l'enregistrement client/abonné sur les serveurs de RevenueCat et n'annule pas l'abonnement de la boutique. RevenueCat ou la boutique peut conserver les données de transaction, de reçu et d'abonnement selon ses propres politiques et obligations légales. Pour une demande concernant ces données du prestataire, contacte-nous à l'adresse indiquée en 2.1 ; nous ne promettons aucun délai fixe pour une procédure du prestataire ou de la boutique.</li>
   <li>Lorsque ton nom d'utilisateur est libéré ou que ton compte est supprimé, ce
@@ -472,6 +508,7 @@ garanties à l'adresse indiquée en 2.1.</p>
   <li>Les données dont la conservation est imposée par la loi (par exemple les
       factures et les documents comptables) sont conservées pendant les durées
       légales applicables.</li>
+<li><strong>Tes données du Score physique</strong> (photo, mesures, scores) sont conservées dans ton compte tant que le compte est ouvert ou jusqu'à ce que tu les supprimes. Les <strong>copies de recherche</strong> (seulement si tu as donné un accord distinct) sont conservées 24 mois au maximum ; elles sont supprimées immédiatement quand tu retires l'accord dans Paramètres › Photos ou que tu supprimes ton compte, mais ne peuvent pas être retirées d'un modèle déjà entraîné jusqu'à ce jour.</li>
 </ul>
 
 <p>Tu peux supprimer ton compte depuis l'application : <strong>Profil → Paramètres →

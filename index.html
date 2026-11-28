@@ -81,7 +81,7 @@
 <header>
   <p class="brand">PerFIT</p>
   <h1>Gizlilik Politikası ve Kullanım Koşulları</h1>
-  <p class="meta">Yürürlük tarihi: <span class="fill">04.09.2026</span> · Son güncelleme: <span class="fill">28.10.2026</span></p>
+  <p class="meta">Yürürlük tarihi: <span class="fill">04.09.2026</span> · Son güncelleme: <span class="fill">28.11.2026</span></p>
 </header>
 
 <div class="callout">
@@ -194,6 +194,11 @@ hazırlanmış aydınlatma metnidir.</p>
     <td>Vücut Takibi'nde, ayrı açık rızanı verdikten sonra isteğe bağlı olarak eklersin</td>
   </tr>
   <tr>
+    <td>Sağlık Bağlantısı verisi</td>
+    <td>Apple Sağlık veya Health Connect'ten, yalnızca verdiğin izinlerle okunan antrenman süresindeki ortalama ve en yüksek nabız ile aktif enerji (kcal) özeti; PerFIT'in antrenmanlarını ve Vücut Takibi'ne girdiğin kiloyu Apple Sağlık / Health Connect'e yazması</td>
+    <td>Sağlık Bağlantısı'nı kendin bağlarsın; izinleri sistem ayarlarından istediğin zaman kaldırabilirsin</td>
+  </tr>
+  <tr>
     <td>Antrenman verisi</td>
     <td>Egzersizler, set/tekrar/ağırlık kayıtları, antrenman süresi ve tarihi, kişisel rekorlar, programlar</td>
     <td>Uygulamayı kullanırken sen kaydedersin</td>
@@ -223,6 +228,11 @@ hazırlanmış aydınlatma metnidir.</p>
     <td>Cihazının bildirim anahtarı (token) ve cihaz türü, bildirim tercihlerin (Sosyal Bildirimler, Kampanya ve fırsatlar). Sana gönderilen bir bildirimde, işlemi yapan kişinin görünen adı ve varsa gönderdiği planın adı yer alır.</td>
     <td>Bildirim izni verdiğinde otomatik oluşturulur; tercihleri sen seçersin</td>
   </tr>
+  <tr>
+    <td>Fizik Puanı verisi</td>
+    <td>Fizik Puanı için eklediğin vücut fotoğrafı ve yüzü cihazda kırpılmış kopyası, girdiğin vücut ölçüleri ve kilo, fotoğraftan çıkarılan iskelet noktaları, hesaplanan puanlar; ayrıca izin verirsen araştırma kopyası (fotoğraf yüz dahil ve ölçüler, takma kimlikle)</td>
+    <td>Fizik Puanı'nda, açık rızanı verdikten sonra isteğe bağlı olarak eklersin; yalnızca 18 yaş ve üzeri</td>
+  </tr>
 </table>
 
 <p><strong>Cihaz kaynaklarına erişim ve uygulama içi metinler:</strong> PerFIT kesin/GPS konumuna, cihaz rehberine, çağrı kayıtlarına veya SMS ve e-posta kutularının içeriğine erişmez. Google Analytics açıkken IP adresinden türetilen yaklaşık coğrafya işlenebilir. Kişisel bildirimleri yerel saatlerde göndermek için işletim sisteminin IANA saat dilimi kimliği, bildirim anahtarıyla birlikte cihaz kaydına yazılır. Antrenör yorumlarına ve plan tekliflerine yazdığın metinler, özelliği sunmak için Firebase'e gönderilir ve ilgili kullanıcılar tarafından görülebilir. Bugün uygulamada reklam gösterilmez, reklam kimliği toplanmaz ve kişisel verilerin reklam amacıyla kimseyle paylaşılmaz (ayrıntı: 2.4, “Reklam ve iş ortaklıkları”).</p>
@@ -232,7 +242,7 @@ birlikte diğer cihazlarında da görünebilmesi için sunucularımızda saklan�
 kabul ettiğin arkadaşlarına ve bağlı antrenörüne görünür.
 <strong>Kendi eklediğin egzersiz görselleri</strong> yalnızca cihazının
 hafızasında kalır, sunucularımıza yüklenmez.
-<strong>Antrenman ve Vücut Takibi fotoğrafların:</strong> Kamerana ve fotoğraflarına yalnızca bir antrenmana ya da Vücut Takibi'ne fotoğraf eklemeyi seçtiğinde erişiriz. Eklediğin fotoğraf cihazının hafızasında, o antrenmana ya da Vücut Takibi kaydına bağlı olarak kalır; hesapla giriş yaptıysan ve Ayarlar'daki “Fotoğraf Yedekleme” anahtarı açıksa (varsayılan olarak açıktır) ayrıca hesabına yedeklenir, böylece telefon değiştirsen de geri gelir. Yedek, Google Cloud'un (Firebase Storage) AB'deki <code>europe-west1</code> bölgesindeki sunucularında şifreli olarak saklanır; yalnız sen erişebilirsin, arkadaşların, antrenörün ve diğer kullanıcılar bu fotoğrafları göremez ve fotoğraf kimseyle paylaşılmaz; Vücut Takibi'ndeki fotoğraf karşılaştırmaları yalnızca cihazında yapılır. Yüklemeden önce fotoğraftaki konum dahil tüm EXIF (üst) verisi silinir. Yedeklemeyi Ayarlar'dan istediğin zaman kapatabilirsin; kapatmak yeni yüklemeyi durdurur, buluttaki fotoğrafları silmez — onları “Buluttaki Fotoğrafları Sil” ile ayrıca silebilirsin. Fotoğrafı, antrenmanı ya da Vücut Takibi kaydını sildiğinde, silme işlemi başarıyla eşitlendiğinde buluttaki yedek kopya silinir; fotoğrafın silindiğini belirten sunucudaki teknik kayıt 2.6'daki saklama takvimini izler. Hesabını sildiğinde tüm fotoğraf yedeklerin silinir. Hesapsız (misafir) kullanımda fotoğraf yalnızca cihazında kalır; hesap açıp antrenmanlarını hesabına devrettiğinde yedeklenmeye başlar. Telefonunun kendi yedeklemesi açıksa (iCloud ya da Google yedeği) fotoğraf o yedeğe de dahil olabilir. Paylaşım kartını Instagram'a ya da başka bir uygulamaya kendin
+<strong>Antrenman, vücut ve fizik fotoğrafların:</strong> Kamerana ve fotoğraflarına yalnızca bir antrenmana, Vücut Takibi'ne ya da Fizik Puanı'na fotoğraf eklemeyi seçtiğinde erişiriz. Uygulama içinde çektiğin antrenman, vücut ve fizik fotoğrafları telefonunda ve hesabına bağlı olarak PerFIT sunucularında (Google Cloud, AB, <code>europe-west1</code>) şifreli saklanır; yalnızca sen erişirsin. Fizik Puanı için fotoğraf, yüzün cihazda kırpılmış hâliyle Google Cloud'un (AB) bir görüntü modeliyle puanlanır; orada saklanmaz ve model eğitiminde kullanılmaz, fotoğraf başka üçüncü kişilerle paylaşılmaz, satılmaz, reklam veya pazarlamada kullanılmaz. Ayrıca izin verirsen fotoğrafın (yüz dahil) ve ondan türetilen ölçüler, puanlamayı ve görüntü modellerimizi geliştirmek amacıyla PerFIT içinde takma kimlikle incelenir; bu izin isteğe bağlıdır, Ayarlar › Fotoğraflar'dan kaldırılabilir ve kaldırınca kopyalar silinir, ancak o güne kadar eğitilmiş modelden çıkarılamaz. Araştırma kopyaları en geç 24 ay sonra, hesabın silindiğinde ise hemen silinir. Yedeklemeyi Ayarlar'dan kapatabilir, buluttaki fotoğraflarını silebilirsin. Vücut Takibi'ndeki fotoğraf karşılaştırmaları yalnızca cihazında yapılır. Yüklemeden önce fotoğraftaki konum dahil tüm EXIF (üst) verisi silinir. Yedekleme, hesapla giriş yaptıysan varsayılan olarak açıktır; kapatmak yeni yüklemeyi durdurur, buluttaki fotoğrafları silmez — onları “Buluttaki Fotoğrafları Sil” ile ayrıca silebilirsin. Fotoğrafı, antrenmanı ya da Vücut Takibi kaydını sildiğinde, silme işlemi başarıyla eşitlendiğinde buluttaki yedek kopya silinir; fotoğrafın silindiğini belirten sunucudaki teknik kayıt 2.6'daki saklama takvimini izler. Hesabını sildiğinde tüm fotoğraf yedeklerin silinir. Hesapsız (misafir) kullanımda fotoğraf yalnızca cihazında kalır; hesap açıp antrenmanlarını hesabına devrettiğinde yedeklenmeye başlar. Telefonunun kendi yedeklemesi açıksa (iCloud ya da Google yedeği) fotoğraf o yedeğe de dahil olabilir. Paylaşım kartını Instagram'a ya da başka bir uygulamaya kendin
 gönderdiğinde o görsel, gönderdiğin uygulamanın koşullarına tabi olur.</p>
 
 <p><strong>Kullanıcı adı:</strong> @kullanıcıadın herkese açık ve aranabilir.
@@ -282,6 +292,10 @@ hiçbir koşulda paylaşılmaz. Antrenör bağlantısını kaldırdığında bu 
     <td><strong>Ayrı açık rızan</strong> (KVKK m.6) — ilk kayıttan önce ayrıca sorulur; Ayarlar → Gizlilik → “Vücut Takibi Rızası” ile geri çekebilirsin</td>
   </tr>
   <tr>
+    <td>Antrenman sırasındaki nabız ve aktif enerji özetinin hesabına yedeklenmesi ve telefon değiştirdiğinde geri getirilmesi</td>
+    <td><strong>Ayrı açık rızan</strong> (KVKK m.6; GDPR m.9(2)(a) ve m.6(1)(a)) — Sağlık'a bağlanırken tek ekranda sorulur; kabul etmezsen özetler yalnızca cihazında kalır. Sağlık Bağlantısı sayfasındaki “Özetleri hesabıma yedekle” anahtarıyla geri çekebilirsin</td>
+  </tr>
+  <tr>
     <td>Arkadaşlık bağlantılarının kurulması ve ilerlemenin paylaşılması</td>
     <td><strong>Açık rızan</strong> — bağlantı isteğini gönderen ve kabul eden sensin</td>
   </tr>
@@ -310,7 +324,17 @@ hiçbir koşulda paylaşılmaz. Antrenör bağlantısını kaldırdığında bu 
     <td>Yasal yükümlülüklerin yerine getirilmesi, taleplere cevap verilmesi</td>
     <td>Hukuki yükümlülük (m.5/2-ç), hakkın tesisi/kullanılması/korunması (m.5/2-e)</td>
   </tr>
+  <tr>
+    <td>Fizik Puanı'nın hesaplanması ve fotoğraf, ölçü ve puanların hesabına yedeklenmesi</td>
+    <td>Sözleşmenin ifası (m.5/2-c) ve <strong>ayrı açık rızan</strong> (KVKK m.6) — ilk fotoğraftan önce sorulur; vermezsen Fizik Puanı kullanılamaz, uygulamanın diğer özellikleri çalışır</td>
+  </tr>
+  <tr>
+    <td>Puanlamanın ve görüntü modellerimizin geliştirilmesi için fotoğrafın (yüz dahil) ve ölçülerin PerFIT içinde takma kimlikle incelenmesi</td>
+    <td><strong>Ayrı ve isteğe bağlı açık rızan</strong> (KVKK m.6) — varsayılan olarak işaretsizdir; Ayarlar › Fotoğraflar'dan geri çekebilirsin. Geri çekince kopyalar silinir, ancak o güne kadar eğitilmiş modelden çıkarılamaz</td>
+  </tr>
 </table>
+
+<p><strong>Fizik Puanı verisi hakkında.</strong> Fizik Puanı'nda önce bir bilgilendirme ekranı gösterilir; bu ekran yalnızca bilgilendirir ve “Anladım” ile kapanır. Açık rıza ayrı bir ekranda, boş başlayan ve her biri “… açık rıza veriyorum” diye biten iki ayrı kutuyla alınır: (1) vücut fotoğrafının puanlanması ve hesabında saklanması (özelliğin çalışması için gereklidir; yüzü cihazda kırpılmış kopya puanlama için, bizim adımıza çalışan hizmet sağlayıcımız Google Cloud'un AB'deki görüntü modeline gönderilir) ve (2) puanlamayı ve görüntü modellerimizi geliştirmek için fotoğrafın (yüz dahil) ve ölçülerin PerFIT içinde takma kimlikle incelenmesi (isteğe bağlıdır). İkinci rızayı geri çektiğinde araştırma kopyaları silinir; ancak o güne kadar eğitilmiş bir modelden çıkarılamaz. Puan bir görünüm tahminidir, sağlık ölçümü değildir.</p>
 
 <div class="callout">
   <p><strong>Sağlık verisi hakkında.</strong> Sakatlık, boy ve kilo bilgilerini
@@ -322,6 +346,7 @@ hiçbir koşulda paylaşılmaz. Antrenör bağlantısını kaldırdığında bu 
   yönlendirebilmesidir. Bu bilgiler olmadan da uygulamayı kullanabilirsin.
   Rızanı Ayarlar'dan geri çektiğinde bu bilgiler silinir ve antrenörle paylaşım
   durur. Sakatlık bilgin hiçbir koşulda antrenörle paylaşılmaz. <strong>Vücut Takibi</strong> (kilo, çevre ölçüleri ve vücut fotoğrafları) için ilk kayıttan önce yukarıdakinden ayrı bir açık rıza (KVKK m.6) sorulur; vazgeçersen kayıt yapılmaz ve uygulamanın diğer tüm özellikleri çalışmaya devam eder. Bu rızayı Ayarlar → Gizlilik → “Vücut Takibi Rızası” satırından istediğin zaman geri çekebilirsin; geri çektiğinde Vücut Takibi verilerin bu cihazdan ve hesabından (yedeklenmiş fotoğraflar dahil) silinir, hesabına bağlı diğer cihazlarında da eşitleme sırasında silinir. Çevrimdışıysan hesaptaki silme, bu cihaz hesabında oturum açıkken bir sonraki eşitlemede yeniden denenir ve o zamana kadar gecikebilir. Bu rıza, sakatlık, boy ve kilo rızandan ayrıdır ve onu etkilemez. Vücut Takibi'ne girdiğin en son kilo, profil kilona da yazılır; Vücut Takibi rızanı geri çektiğinde bu değer de silinir, ancak sakatlık, boy ve kilo rızanı verdiysen o rıza kapsamında kalır.</p>
+  <p><strong>Sağlık Bağlantısı verisi hakkında.</strong> Apple Sağlık veya Health Connect'e bağlanmak isteğe bağlıdır ve hesap gerektirmez. Bağladığında PerFIT yalnızca verdiğin izinlerle (1) tamamladığın antrenmanları “Kuvvet antrenmanı” olarak ve Vücut Takibi'ne girdiğin kiloyu Apple Sağlık / Health Connect'e yazar, (2) antrenmanın süresi içindeki ortalama ve en yüksek nabız ile aktif enerji (kcal) özetini okur. Okunan değerler önce yalnızca cihazında saklanır. Hesapla giriş yaptıysan, Sağlık'a bağlanırken tek ekranda ayrı bir açık rıza (KVKK m.6; GDPR m.9(2)(a)) sorulur: kabul edersen nabız ve kalori özetlerin AB'deki (<code>europe-west1</code>) hesabına yedeklenir ve telefon değiştirdiğinde geri gelir. Bu özetleri yalnızca sen görebilirsin; arkadaşların, antrenörün ve diğer kullanıcılar göremez, antrenman kaydına eklenmez, reklam ya da analitik amacıyla kullanılmaz ve üçüncü taraflarla paylaşılmaz. Kabul etmezsen özetler yalnızca cihazında kalır ve bağlantı aynı şekilde çalışır. Rızayı Sağlık Bağlantısı sayfasındaki “Özetleri hesabıma yedekle” anahtarından istediğin zaman geri çekebilirsin; geri çektiğinde buluttaki özetler silinir (cihazındaki özetler kalır, hesabına bağlı diğer cihazlarda yedekleme durur). Bu rıza, Vücut Takibi rızandan ve diğer rızalarından ayrıdır. Kilonu Apple Sağlık veya Health Connect'ten PerFIT'e aktarmayız. PerFIT'in Sağlık'a yazdığı kayıtlar bağlantıyı kessen de orada kalır; onları Sağlık uygulamasından silebilirsin. Misafir kullanımda hiçbir sağlık özeti buluta gönderilmez.</p>
 </div>
 
 <h3>2.4 Verilerin aktarılması</h3>
@@ -350,6 +375,11 @@ sağlayıcıların altyapısında işlenir:</p>
     <td>RevenueCat, Inc. (ABD)</td>
     <td>Abonelik durumunun doğrulanması ve cihazlar arasında eşitlenmesi</td>
     <td>PerFIT hesap kimliğin (takma adlı; giriş yapmadan önce rastgele anonim bir kimlik), mağaza işlem/makbuz verisi ve abonelik durumu; e-posta adresin RevenueCat'e aktarılmaz</td>
+  </tr>
+  <tr>
+    <td>Google Cloud (görüntü modeli, AB)</td>
+    <td>Fizik Puanı için görüntü puanlama</td>
+    <td>Yüzü cihazda kırpılmış fotoğraf kopyası; orada saklanmaz, model eğitiminde kullanılmaz. Başka üçüncü kişi almaz</td>
   </tr>
 </table>
 
@@ -389,12 +419,15 @@ ayrıca incelenebilir.</p>
 
 <p>Hesapla kullanım Firebase aktarımını gerektirir; bunu istemiyorsan uygulamayı <strong>misafir modunda</strong> kullanabilirsin. Bu modda kaydettiğin antrenman ve profil kayıtları bir PerFIT hesabına senkronlanmaz. Kullanım ölçümü açıksa antrenman süresi ve set sayısı gibi özet olaylar Firebase kullanıcı kimliği olmadan, Analytics kurulum/cihaz kimlikleri ve IP adresinden türetilen yaklaşık coğrafyayla birlikte işlenebilir. Bildirim ayarlarına göre bir FCM bildirim anahtarı ile hata ve çökme kayıtları da gönderilebilir. RevenueCat, abonelik durumunu doğrulamak için rastgele bir anonim kimlik kullanır. Bu teknik kimlikler adın veya e-posta adresin değildir, ancak verinin hiçbir kimlikle ilişkilendirilmediği anlamına gelmez.</p>
 
+<p>Fizik Puanı'nda puanlama için yüzü cihazda kırpılmış kopya, Google Cloud'un AB'deki bir görüntü modeline gönderilir; Türkiye dışına bu aktarım da yukarıdaki standart sözleşme hükümlerine dayanır. Kopya orada saklanmaz ve model eğitiminde kullanılmaz; fotoğraf başka üçüncü kişilerle paylaşılmaz, satılmaz, reklam veya pazarlamada kullanılmaz.</p>
+
 <h3 id="hesap-silme">2.6 Saklama süresi ve hesabını silme</h3>
 
 <ul>
   <li><strong>Hesabın açık olduğu sürece</strong> verilerin saklanır.</li>
   <li><strong>Sildiğin kayıtlar</strong> (antrenman, vücut ölçümü ve Akıllı Program ayarları; fotoğraf dosyaları için aşağıdaki kural geçerlidir) cihazındaki görünür listelerden hemen kaldırılır; dışa aktarma silinmiş kayıtları içermez. Hesabındaki sunucu kaydı eşitleme için 30 günlük saklama süresine girer. PerFIT'in politikası bu sürenin sonunda kaydı fiziksel olarak silmektir. Bu kayıtlar için otomatik kalıcı temizleme şu anda etkin değildir; kayıt kaldırılana kadar saklama süresi uzayabilir. Silme talebi için 2.1'deki adresten bize yazabilirsin; otomatik temizleme veya sabit tamamlanma süresi vaat etmiyoruz.</li>
   <li><strong>Vücut Takibi verilerin</strong> (ölçüler ve yedeklenen fotoğraflar dahil), Vücut Takibi rızanı geri çekene ya da kaydı silene kadar saklanır; rızayı geri çektiğinde cihazından ve hesabından silme işlemi başlatılır. <strong>Yedeklenen antrenman ve Vücut Takibi fotoğraflarının</strong> buluttaki kopyası, fotoğrafı, antrenmanı ya da Vücut Takibi kaydını silme işlemi başarıyla eşitlendiğinde silinir; fotoğrafın silindiğini belirten sunucudaki teknik kayıt yukarıdaki 30 günlük politikayı izler. Hesap silme işlemi fotoğraf yedeklerinin silinmesini başlatır; PerFIT'in politikası bunu 30 gün içinde tamamlamaktır. Teknik bir hata veya yeniden deneme işlemi bu süreyi uzatabilir; böyle bir durumda 2.1'deki adresten bize yazabilirsin.</li>
+  <li><strong>Sağlık Bağlantısı nabız ve kalori özetlerin</strong> (hesabına yedeklendiyse), rızanı geri çekene, ilgili antrenmanı silene ya da hesabını silene kadar saklanır; rızayı geri çektiğinde buluttaki özetler silinir, antrenmanı sildiğinde o antrenmanın özet değerleri buluttan silinir (geriye yalnızca değer taşımayan silme işareti kalır ve yukarıdaki 30 günlük politikayı izler).</li>
   <li>Hesabını sildiğinde profil, antrenman ve bağlantı verilerini silme işlemi başlar; PerFIT'in politikası kalıcı silmeyi <strong>30 gün içinde</strong> tamamlamaktır. Teknik bir hata veya yeniden deneme işlemi bu süreyi uzatabilir; böyle bir durumda 2.1'deki adresten bize yazabilirsin.</li>
   <li><strong>RevenueCat kaydı:</strong> PerFIT hesabını uygulama içinden silmek, bu cihazdaki RevenueCat SDK kimliğini hesaptan çıkarır; RevenueCat'in sunucusundaki müşteri/abone kaydını otomatik olarak silmez ve mağaza aboneliğini iptal etmez. RevenueCat veya mağaza, işlem, makbuz ve abonelik kayıtlarını kendi politikaları ve yasal yükümlülükleri uyarınca saklayabilir. Bu sağlayıcı kayıtlarıyla ilgili talep için 2.1'deki adresten bize yazabilirsin; sağlayıcı veya mağaza işlemi için sabit bir tamamlanma süresi vaat etmiyoruz.</li>
   <li>Kullanıcı adın bırakıldığında veya hesabın silindiğinde
@@ -408,6 +441,7 @@ ayrıca incelenebilir.</p>
       bildirim denemesinde otomatik olarak temizlenir.</li>
   <li>Mevzuat gereği saklanması zorunlu veriler (örneğin fatura ve muhasebe
       kayıtları) ilgili kanuni süreler boyunca saklanır.</li>
+<li><strong>Fizik Puanı verilerin</strong> (fotoğraf, ölçüler, puanlar) hesabında, hesabın açık olduğu sürece ya da sen silene kadar saklanır. <strong>Araştırma kopyaları</strong> (yalnızca ayrıca izin verdiysen) en fazla 24 ay saklanır; izni Ayarlar › Fotoğraflar'dan geri çektiğinde ya da hesabını sildiğinde hemen silinir, ancak o güne kadar eğitilmiş modelden çıkarılamaz.</li>
 </ul>
 
 <p>Hesabını uygulama içinden silebilirsin: <strong>Profil → Ayarlar → Hesabı
@@ -461,7 +495,7 @@ yürürlükteki sürümü gösterir.</p>
 Avrupa Birliği Genel Veri Koruma Tüzüğü (“GDPR”) de uygulanır. Kısaca:</p>
 
 <ul>
-  <li><strong>Hukuki dayanaklar (GDPR m.6 ve m.9):</strong> 2.3'teki KVKK dayanakları şu GDPR dayanaklarına karşılık gelir: sözleşmenin ifası (m.6(1)(b)), meşru menfaat (m.6(1)(f)), rıza (m.6(1)(a)), hukuki yükümlülük (m.6(1)(c)); sakatlık, boy ve kilo gibi sağlık verileri için açık rıza (m.9(2)(a)).</li>
+  <li><strong>Hukuki dayanaklar (GDPR m.6 ve m.9):</strong> 2.3'teki KVKK dayanakları şu GDPR dayanaklarına karşılık gelir: sözleşmenin ifası (m.6(1)(b)), meşru menfaat (m.6(1)(f)), rıza (m.6(1)(a)), hukuki yükümlülük (m.6(1)(c)); sakatlık, boy ve kilo gibi sağlık verileri ile Fizik Puanı için eklediğin vücut fotoğrafı ve vücut ölçüleri için açık rıza (m.9(2)(a)).</li>
   <li><strong>Haklarınız (m.15–22):</strong> erişim, düzeltme, silme, işlemenin kısıtlanması, veri taşınabilirliği (m.20), meşru menfaate dayanan işlemeye itiraz (m.21) ve rızanı her zaman geri çekme hakkı. PerFIT, hukuki veya benzer ölçüde önemli sonuç doğuran, yalnızca otomatik işlemeye dayalı karar vermez.</li>
   <li><strong>Başvuru:</strong> hesabını uygulama içinden silebilirsin; diğer talepler için support@itsperfit.app adresine yaz. Talebin en geç bir ay içinde (KVKK kapsamında 30 gün) cevaplanır.</li>
   <li><strong>Şikâyet hakkı (m.77):</strong> yaşadığın, çalıştığın veya ihlalin gerçekleştiği AB ülkesindeki veri koruma denetim makamına şikâyette bulunabilirsin. Türkiye'de yetkili makam Kişisel Verileri Koruma Kurulu'dur.</li>

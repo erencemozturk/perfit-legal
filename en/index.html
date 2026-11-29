@@ -81,7 +81,7 @@
 <header>
   <p class="brand">PerFIT</p>
   <h1>Privacy Policy and Terms of Use</h1>
-  <p class="meta">Effective date: <span class="fill">4 September 2026</span> · Last updated: <span class="fill">28 October 2026</span></p>
+  <p class="meta">Effective date: <span class="fill">4 September 2026</span> · Last updated: <span class="fill">28 November 2026</span></p>
 </header>
 
 <div class="callout">
@@ -200,6 +200,11 @@ every request described in 2.8.</p>
     <td>You optionally add them in Body Tracking, after giving your separate explicit consent</td>
   </tr>
   <tr>
+    <td>Health connection data</td>
+    <td>With the permissions you grant, the average and maximum heart rate and the active energy (kcal) summary for the duration of a workout, read from Apple Health or Health Connect; and PerFIT writing your workouts and the weight you enter in Body Tracking to Apple Health / Health Connect</td>
+    <td>You connect it yourself; you can remove the permissions in your system settings at any time</td>
+  </tr>
+  <tr>
     <td>Workout data</td>
     <td>Exercises, set/rep/weight records, workout duration and date, personal records, programs</td>
     <td>You record it while using the app</td>
@@ -229,6 +234,11 @@ every request described in 2.8.</p>
     <td>Your device's notification token and device type, your notification preferences (Social Notifications, Offers and deals). A notification sent to you includes the display name of the person who performed the action and, if any, the name of the plan they sent.</td>
     <td>Created automatically when you grant notification permission; you choose the preferences</td>
   </tr>
+  <tr>
+    <td>Physique Score data</td>
+    <td>The body photo you add for Physique Score and its copy with your face cropped out on your device, the body measurements and weight you enter, skeleton points derived from the photo, the calculated scores; and, only if you additionally give permission, a research copy (photo including face, and measurements, under a pseudonymous ID)</td>
+    <td>You add it in Physique Score, optionally, after giving your explicit consent; 18 or older only</td>
+  </tr>
 </table>
 
 <p><strong>Device access and text entered in the app:</strong> PerFIT does not access your precise/GPS location, device contacts, call logs, or the contents of your SMS or email inboxes. When Google Analytics is on, approximate geography derived from the IP address may be processed. To deliver personal notifications at local times, the operating system's IANA time-zone identifier is written to the device record with the notification token. Text you enter in coach comments and plan offers is sent to Firebase to provide those features and can be seen by the relevant users. Today the app shows no ads, collects no advertising ID and shares no personal data with anyone for advertising (details: 2.4, “Advertising and partnerships”).</p>
@@ -238,7 +248,7 @@ servers so that it can appear on your other devices along with your account;
 it is visible to the friends you have accepted and to your connected coach.
 <strong>Exercise images you add yourself</strong> stay only in your device's
 storage and are not uploaded to our servers.
-<strong>Your workout and Body Tracking photos:</strong> We access your camera and photos only when you choose to add a photo to a workout or to Body Tracking. The photo you add stays in your device's storage, attached to that workout or Body Tracking entry; if you are signed in to an account and “Photo Backup” in Settings is on (it is on by default), it is also backed up to your account, so it comes back if you change phones. The backup is stored encrypted on Google Cloud (Firebase Storage) servers in the EU (<code>europe-west1</code> region); only you can access it, your friends, your coach and other users cannot see these photos, and the photo is not shared with anyone; photo comparisons in Body Tracking are made only on your device. Before upload, all EXIF metadata in the photo, including location, is removed. You can turn backup off in Settings at any time; turning it off stops new uploads but does not delete the photos already in the cloud — you can delete those separately with “Delete Cloud Photos”. When you delete the photo, the workout or the Body Tracking entry, its backed-up cloud copy is deleted when the deletion is successfully synced; the server-side technical record marking the photo as deleted follows the retention schedule in section 2.6. When you delete your account, all of your photo backups are deleted. If you use the app without an account (guest mode), the photo stays only on your device; it starts being backed up once you create an account and move your workouts to it. If your phone's own backup is turned on (iCloud or Google backup), the photo may also be included in that backup. When you send a
+<strong>Your workout, body and physique photos:</strong> We access your camera and photos only when you choose to add a photo to a workout, to Body Tracking or to Physique Score. The workout, body and physique photos you take in the app are stored on your phone and, linked to your account, encrypted on PerFIT's servers (Google Cloud, EU, <code>europe-west1</code>); only you can access them. For Physique Score, the photo is scored by an image model on Google Cloud (EU) using a copy with your face cropped out on your device; it is not stored there and not used to train the model, and the photo is not shared with any other third party, sold, or used in advertising or marketing. If you additionally give permission, your photo (face included) and the measurements derived from it are reviewed within PerFIT under a pseudonymous ID to improve scoring and our image models; this permission is optional, can be withdrawn under Settings › Photos, and withdrawing deletes the copies, but they cannot be removed from a model trained up to that day. Research copies are deleted after 24 months at the latest, and immediately when your account is deleted. You can turn off backup in Settings and delete your photos in the cloud. Photo comparisons in Body Tracking are made only on your device. Before upload, all EXIF metadata in the photo, including location, is removed. Backup is on by default when you are signed in to an account; turning it off stops new uploads but does not delete the photos already in the cloud — you can delete those separately with “Delete Cloud Photos”. When you delete the photo, the workout or the Body Tracking entry, its backed-up cloud copy is deleted when the deletion is successfully synced; the server-side technical record marking the photo as deleted follows the retention schedule in section 2.6. When you delete your account, all of your photo backups are deleted. If you use the app without an account (guest mode), the photo stays only on your device; it starts being backed up once you create an account and move your workouts to it. If your phone's own backup is turned on (iCloud or Google backup), the photo may also be included in that backup. When you send a
 share card to Instagram or another app yourself, that image is subject to the
 terms of the app you send it to.</p>
 
@@ -297,6 +307,11 @@ GDPR.</p>
     <td><strong>Your explicit consent</strong> (art. 9(2)(a) and 6(1)(a)) — asked separately before the first entry; withdraw under Settings → Privacy → “Body Tracking Consent”</td>
   </tr>
   <tr>
+    <td>Backing up your heart rate and active energy summaries to your account and restoring them when you change phones</td>
+    <td><strong>Your separate explicit consent</strong> (KVKK art. 6) — asked once on a single screen when you connect to Health; if you decline, the summaries stay on your device only; withdraw with the “Back up summaries to my account” switch on the Health connection page</td>
+    <td><strong>Your explicit consent</strong> (art. 9(2)(a) and 6(1)(a)) — asked once on a single screen when you connect to Health; if you decline, the summaries stay on your device only; withdraw with the “Back up summaries to my account” switch on the Health connection page</td>
+  </tr>
+  <tr>
     <td>Establishing friend connections and sharing progress</td>
     <td><strong>Your explicit consent</strong> — you are the one who sends and accepts the connection request</td>
     <td><strong>Your consent</strong> (art. 6(1)(a)) — you are the one who sends and accepts the connection request</td>
@@ -332,7 +347,19 @@ GDPR.</p>
     <td>Legal obligation (art. 5/2-ç), establishment, exercise or protection of a right (art. 5/2-e)</td>
     <td>Legal obligation (art. 6(1)(c)); establishment, exercise or defence of legal claims (art. 6(1)(f))</td>
   </tr>
+  <tr>
+    <td>Calculating the Physique Score and backing up the photo, measurements and scores to your account</td>
+    <td>Performance of the contract (KVKK art. 5/2-c) and your <strong>separate explicit consent</strong> (KVKK art. 6) — asked before the first photo; if you decline, Physique Score is unavailable and the rest of the app keeps working</td>
+    <td>Art. 6(1)(b) (contract) and Art. 9(2)(a) (explicit consent)</td>
+  </tr>
+  <tr>
+    <td>Reviewing the photo (face included) and measurements within PerFIT under a pseudonymous ID to improve scoring and our image models</td>
+    <td><strong>Your separate, optional explicit consent</strong> (KVKK art. 6) — unchecked by default; you can withdraw it in Settings › Photos. Withdrawing deletes the copies, but they cannot be removed from a model trained up to that day</td>
+    <td>Art. 9(2)(a) (explicit consent) and Art. 6(1)(a)</td>
+  </tr>
 </table>
+
+<p><strong>About Physique Score data.</strong> Physique Score first shows an information screen; it only informs and is closed with “Got It”. Explicit consent is collected on a separate screen with two separate boxes that start unticked, each worded “I give my explicit consent to …”: (1) scoring the body photo and storing it in your account (required for the feature to work; the copy with your face cropped out on your device is sent for scoring to the EU image model of Google Cloud, our service provider acting on our behalf) and (2) reviewing the photo (face included) and measurements within PerFIT under a pseudonymous ID to improve scoring and our image models (optional). When you withdraw the second consent, the research copies are deleted; they cannot, however, be removed from a model trained up to that day. The score is an appearance estimate, not a health measurement.</p>
 
 <p>Where we rely on legitimate interest, our interest is to run, secure and
 improve the app; you can object to this processing at any time (see 2.8). Where
@@ -350,6 +377,7 @@ the processing that took place before.</p>
   you withdraw your consent in Settings, this information is deleted and sharing
   with your coach stops. Your injury information is never shared with
   coaches. <strong>Body Tracking</strong> (weight, body measurements and body photos) has its own separate explicit consent (KVKK art. 6; GDPR art. 9(2)(a)), asked before your first entry; if you decline, nothing is saved and every other feature of the app keeps working. You can withdraw this consent any time under Settings → Privacy → “Body Tracking Consent”; when you do, your Body Tracking data is deleted from this device and your account (including backed-up photos), and from your other devices when they sync. If you are offline, the deletion in your account is retried the next time this device syncs while you are signed in to that account, and may be delayed until then. This consent is separate from, and does not affect, the injury, height and weight consent above. The latest weight you enter in Body Tracking also updates your profile weight; when you withdraw Body Tracking consent this value is deleted too, unless you have given the injury, height and weight consent, in which case it stays under that consent.</p>
+  <p><strong>About health connection data.</strong> Connecting to Apple Health or Health Connect is optional and does not require an account. When you connect, PerFIT, only with the permissions you grant, (1) writes your completed workouts as “Strength training” and the weight you enter in Body Tracking to Apple Health / Health Connect, and (2) reads the average and maximum heart rate and the active energy (kcal) summary for the duration of your workout. The values read are first stored on your device only. If you are signed in with an account, a separate explicit consent (KVKK art. 6; GDPR art. 9(2)(a)) is asked once on a single screen when you connect to Health: if you agree, your heart rate and calorie summaries are backed up to your account in the EU (<code>europe-west1</code>) and come back when you change phones. Only you can see these summaries; your friends, your coach and other users cannot, they are not added to the workout record, they are not used for advertising or analytics and they are not shared with third parties. If you decline, the summaries stay on your device only and the connection works the same way. You can withdraw this consent at any time with the “Back up summaries to my account” switch on the Health connection page; when you withdraw, the summaries in the cloud are deleted (the summaries on your device stay, and backup stops on your other devices). This consent is separate from your Body Tracking consent and your other consents. We do not import your weight from Apple Health or Health Connect into PerFIT. Records PerFIT wrote to Health stay there even if you disconnect; you can delete them in the Health app. In guest use, no health summary is sent to the cloud.</p>
 </div>
 
 <h3>2.4 Recipients and service providers</h3>
@@ -380,6 +408,11 @@ stores, which act for themselves:</p>
     <td>RevenueCat, Inc. (USA)</td>
     <td>Verifying and syncing your subscription status</td>
     <td>Your PerFIT account ID (pseudonymous; before sign-in, a random anonymous ID), store transaction/receipt data and subscription status; your email address is not sent to RevenueCat</td>
+  </tr>
+  <tr>
+    <td>Google Cloud (image model, EU)</td>
+    <td>Image scoring for Physique Score</td>
+    <td>The photo copy with your face cropped out on your device; not stored there and not used to train the model. No other third party receives it</td>
   </tr>
 </table>
 
@@ -427,12 +460,15 @@ for information about the safeguards at the address in 2.1.</p>
 
 <p>Using the app with an account requires a Firebase transfer; if you do not want that, you can use <strong>guest mode</strong>. Workout and profile records you save in this mode are not synced to a PerFIT account. When usage measurement is on, summary events such as workout duration and set count may be processed without a Firebase user ID, together with Analytics installation/device identifiers and approximate geography derived from the IP address. Depending on notification settings, an FCM notification token and error and crash logs may also be sent. RevenueCat uses a random anonymous identifier to check subscription status. These technical identifiers are not your name or email address, but that does not mean the data is linked to no identifier.</p>
 
+<p>For Physique Score, the copy with your face cropped out on your device is sent for scoring to an image model of Google Cloud in the EU; this transfer outside Türkiye also relies on the standard contractual clauses above. The copy is not stored there and not used to train the model; the photo is not shared with any other third party, sold, or used in advertising or marketing.</p>
+
 <h3 id="hesap-silme">2.6 Retention and deleting your account</h3>
 
 <ul>
   <li>Your data is kept <strong>while your account is open.</strong></li>
   <li><strong>Records you delete</strong> (workouts, body measurements and Smart Program adjustments; photo files follow the rule below) are removed from visible lists on your device immediately; data exports do not include deleted records. The server record in your account enters a 30-day retention period for synchronization. PerFIT's policy is to physically delete it after that period. Automatic permanent cleanup for these records is not currently enabled, so retention may extend until the record is removed. For a deletion request, contact us at the address in 2.1; we do not promise automatic cleanup or a fixed completion time.</li>
   <li><strong>Your Body Tracking data</strong> (including backed-up photos) is kept until you withdraw your Body Tracking consent or delete the entry; withdrawal starts deletion from your device and account. The cloud copies of <strong>your backed-up workout and Body Tracking photos</strong> are deleted when deletion of the photo, workout or Body Tracking entry is successfully synced; the server-side technical record marking the photo as deleted follows the 30-day policy above. Account deletion starts deletion of photo backups; PerFIT's policy is to complete this within 30 days. A technical error or retry may extend that period; if this happens, contact us at the address in 2.1.</li>
+  <li><strong>Your health connection heart rate and calorie summaries</strong> (if backed up to your account) are kept until you withdraw your consent, delete the workout or delete your account; when you withdraw your consent the summaries in the cloud are deleted, and when you delete a workout its summary values are deleted from the cloud (only a deletion marker without values remains and follows the 30-day policy above).</li>
   <li>When you delete your account, deletion of your profile, workout and connection data starts; PerFIT's policy is to complete permanent deletion <strong>within 30 days.</strong> A technical error or retry may extend that period; if this happens, contact us at the address in 2.1.</li>
   <li><strong>RevenueCat record:</strong> deleting your PerFIT account in the app logs the RevenueCat SDK identity on this device out of the account; it does not automatically delete the customer/subscriber record on RevenueCat's servers or cancel the store subscription. RevenueCat or the store may retain transaction, receipt and subscription records under their own policies and legal obligations. For a request about those provider records, contact us at the address in 2.1; we do not promise a fixed completion time for a provider or store process.</li>
   <li>When your username is released or your account is deleted, it stays in
@@ -446,6 +482,7 @@ for information about the safeguards at the address in 2.1.</p>
       automatically on the first delivery attempt.</li>
   <li>Data that must be kept by law (for example invoice and accounting records)
       is kept for the relevant statutory periods.</li>
+<li><strong>Your Physique Score data</strong> (photo, measurements, scores) is kept in your account for as long as the account is open or until you delete it. <strong>Research copies</strong> (only if you separately gave permission) are kept for 24 months at most; they are deleted immediately when you withdraw the permission under Settings › Photos or delete your account, but cannot be removed from a model trained up to that day.</li>
 </ul>
 
 <p>You can delete your account from inside the app: <strong>Profile → Settings →

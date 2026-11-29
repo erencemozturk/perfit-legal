@@ -81,7 +81,7 @@
 <header>
   <p class="brand">PerFIT</p>
   <h1>Política de privacidad y condiciones de uso</h1>
-  <p class="meta">Fecha de entrada en vigor: <span class="fill">4 de septiembre de 2026</span> · Última actualización: <span class="fill">28 de octubre de 2026</span></p>
+  <p class="meta">Fecha de entrada en vigor: <span class="fill">4 de septiembre de 2026</span> · Última actualización: <span class="fill">28 de noviembre de 2026</span></p>
 </header>
 
 <div class="callout">
@@ -204,6 +204,11 @@ para cualquiera de las solicitudes descritas en el apartado 2.8.</p>
     <td>Los añades de forma opcional en el Seguimiento corporal, tras dar tu consentimiento explícito y por separado</td>
   </tr>
   <tr>
+    <td>Datos de la conexión con Salud</td>
+    <td>Con los permisos que concedes, el resumen de pulso medio y máximo y de energía activa (kcal) durante el entrenamiento, leído de Apple Salud o Health Connect; y que PerFIT escriba tus entrenamientos y el peso que introduces en el Seguimiento corporal en Apple Salud / Health Connect</td>
+    <td>La conectas tú; puedes quitar los permisos en los ajustes del sistema cuando quieras</td>
+  </tr>
+  <tr>
     <td>Datos de entrenamiento</td>
     <td>Ejercicios, registros de series, repeticiones y peso, duración y fecha del entrenamiento, récords personales, programas</td>
     <td>Los registras tú mientras usas la app</td>
@@ -233,6 +238,11 @@ para cualquiera de las solicitudes descritas en el apartado 2.8.</p>
     <td>El token de notificaciones de tu dispositivo y el tipo de dispositivo, tus preferencias de notificaciones (Notificaciones sociales, Ofertas y promociones). Una notificación que se te envía incluye el nombre visible de la persona que realizó la acción y, si lo hay, el nombre del plan que te envió.</td>
     <td>Se crean automáticamente cuando concedes el permiso de notificaciones; las preferencias las eliges tú</td>
   </tr>
+  <tr>
+    <td>Datos de la Puntuación de físico</td>
+    <td>La foto de cuerpo que añades para la Puntuación de físico y su copia con la cara recortada en tu dispositivo, las medidas corporales y el peso que introduces, los puntos del esqueleto obtenidos de la foto, las puntuaciones calculadas; y, solo si además das tu permiso, una copia de investigación (foto con la cara y medidas, con identificador seudónimo)</td>
+    <td>La añades en la Puntuación de físico, de forma opcional, después de dar tu consentimiento explícito; solo para mayores de 18 años</td>
+  </tr>
 </table>
 
 <p><strong>Acceso a recursos del dispositivo y textos introducidos en la app:</strong> PerFIT no accede a tu ubicación precisa/GPS, a los contactos del dispositivo, a los registros de llamadas ni al contenido de tus bandejas de SMS o correo electrónico. Cuando Google Analytics está activado, puede tratarse una región geográfica aproximada derivada de la dirección IP. Para enviar notificaciones personales a horas locales, el identificador de zona horaria IANA del sistema operativo se guarda en el registro del dispositivo junto con el token de notificaciones. Los textos que escribes en comentarios del coach y ofertas de planes se envían a Firebase para prestar esas funciones y pueden verlos los usuarios implicados. Hoy la app no muestra anuncios, no recoge ningún identificador publicitario ni comparte datos personales con nadie con fines publicitarios (detalles: 2.4, «Publicidad y colaboraciones»).</p>
@@ -241,7 +251,7 @@ para cualquiera de las solicitudes descritas en el apartado 2.8.</p>
 nuestros servidores para que pueda aparecer en tus otros dispositivos junto con
 tu cuenta; la ven los amigos que has aceptado y el coach con quien tienes conexión. <strong>Las imágenes de ejercicios que añades tú</strong> se quedan
 solo en el almacenamiento de tu dispositivo y no se suben a nuestros servidores.
-<strong>Tus fotos de entrenamiento y de Seguimiento corporal:</strong> accedemos a tu cámara y a tus fotos solo cuando eliges añadir una foto a un entrenamiento o al Seguimiento corporal. La foto que añades se queda en el almacenamiento de tu dispositivo, asociada a ese entrenamiento o a esa entrada del Seguimiento corporal; si has iniciado sesión con una cuenta y «Copia de seguridad de fotos» está activada en Ajustes (lo está por defecto), además se guarda en tu cuenta, para que vuelva si cambias de móvil. La copia se almacena cifrada en servidores de Google Cloud (Firebase Storage) en la UE (región <code>europe-west1</code>); solo tú puedes acceder a ella, tus amigos, tu entrenador y otros usuarios no pueden ver estas fotos, y la foto no se comparte con nadie; las comparaciones de fotos del Seguimiento corporal se hacen solo en tu dispositivo. Antes de subirla, se eliminan todos los metadatos EXIF de la foto, incluida la ubicación. Puedes desactivar la copia en Ajustes cuando quieras; así se detienen las subidas nuevas, pero no se borran las fotos que ya están en la nube: puedes eliminarlas aparte con «Eliminar fotos de la nube». Cuando eliminas la foto, el entrenamiento o la entrada del Seguimiento corporal, su copia de seguridad en la nube se elimina cuando la eliminación se sincroniza correctamente; el registro técnico del servidor que marca la foto como eliminada sigue el calendario de conservación de la sección 2.6. Cuando eliminas tu cuenta, se eliminan todas tus copias de fotos. Sin cuenta (modo invitado), la foto se queda solo en tu dispositivo; empieza a copiarse cuando creas una cuenta y traspasas a ella tus entrenamientos. Si la copia de seguridad propia de tu móvil está activada (iCloud o copia de seguridad de Google), la foto también puede incluirse en esa copia. Cuando envías tú una
+<strong>Tus fotos de entrenamiento, de cuerpo y de físico:</strong> Accedemos a tu cámara y a tus fotos solo cuando eliges añadir una foto a un entrenamiento, al Seguimiento corporal o a la Puntuación de físico. Las fotos de entrenamiento, de cuerpo y de físico que haces en la app se guardan en tu móvil y, vinculadas a tu cuenta, cifradas en los servidores de PerFIT (Google Cloud, UE, <code>europe-west1</code>); solo tú tienes acceso. Para la Puntuación de físico, la foto se puntúa con un modelo de imagen de Google Cloud (UE) a partir de una copia en la que tu cara se ha recortado en tu dispositivo; allí no se guarda ni se usa para entrenar el modelo, y la foto no se comparte con otros terceros, no se vende ni se usa en publicidad o marketing. Si además das tu permiso, tu foto (cara incluida) y las medidas derivadas de ella se revisan dentro de PerFIT con un identificador seudónimo para mejorar la puntuación y nuestros modelos de imagen; este permiso es opcional, se puede retirar en Ajustes › Fotos y, al retirarlo, las copias se eliminan, pero no pueden quitarse de un modelo ya entrenado hasta ese día. Las copias de investigación se eliminan como máximo a los 24 meses y, al eliminar tu cuenta, de inmediato. Puedes desactivar la copia de seguridad en Ajustes y eliminar tus fotos en la nube. Las comparaciones de fotos del Seguimiento corporal se hacen solo en tu dispositivo. Antes de subirla, se eliminan todos los metadatos EXIF de la foto, incluida la ubicación. La copia de seguridad está activada por defecto cuando has iniciado sesión con una cuenta; desactivarla detiene las subidas nuevas, pero no borra las fotos que ya están en la nube: puedes eliminarlas aparte con «Eliminar fotos de la nube». Cuando eliminas la foto, el entrenamiento o la entrada del Seguimiento corporal, su copia de seguridad en la nube se elimina cuando la eliminación se sincroniza correctamente; el registro técnico del servidor que marca la foto como eliminada sigue el calendario de conservación de la sección 2.6. Cuando eliminas tu cuenta, se eliminan todas tus copias de fotos. Sin cuenta (modo invitado), la foto se queda solo en tu dispositivo; empieza a copiarse cuando creas una cuenta y traspasas a ella tus entrenamientos. Si la copia de seguridad propia de tu móvil está activada (iCloud o copia de seguridad de Google), la foto también puede incluirse en esa copia. Cuando envías tú una
 tarjeta para compartir a Instagram o a otra app, esa imagen
 queda sujeta a las condiciones de la app a la que la envías.</p>
 
@@ -304,6 +314,11 @@ RGPD.</p>
     <td><strong>Tu consentimiento explícito</strong> (arts. 9.2.a y 6.1.a): se pide aparte antes del primer registro; puedes retirarlo en Ajustes → Privacidad → «Consentimiento del seguimiento corporal»</td>
   </tr>
   <tr>
+    <td>Guardar en tu cuenta los resúmenes de pulso y energía activa y recuperarlos cuando cambies de teléfono</td>
+    <td><strong>Tu consentimiento explícito y por separado</strong> (KVKK, art. 6) — se pregunta una vez, en una sola pantalla, al conectar con Salud; si no aceptas, los resúmenes se quedan solo en tu dispositivo; retíralo con el interruptor «Guardar resúmenes en mi cuenta» en la página de la conexión con Salud</td>
+    <td><strong>Tu consentimiento explícito</strong> (art. 9.2.a y 6.1.a) — se pregunta una vez, en una sola pantalla, al conectar con Salud; si no aceptas, los resúmenes se quedan solo en tu dispositivo; retíralo con el interruptor «Guardar resúmenes en mi cuenta» en la página de la conexión con Salud</td>
+  </tr>
+  <tr>
     <td>Establecer conexiones de amistad y compartir el progreso</td>
     <td><strong>Tu consentimiento explícito</strong>: eres tú quien envía y acepta la solicitud de conexión</td>
     <td><strong>Tu consentimiento</strong> (art. 6.1.a): eres tú quien envía y acepta la solicitud de conexión</td>
@@ -339,7 +354,19 @@ RGPD.</p>
     <td>Obligación legal (art. 5/2-ç); establecimiento, ejercicio o protección de un derecho (art. 5/2-e)</td>
     <td>Obligación legal (art. 6.1.c); formulación, ejercicio o defensa de reclamaciones (art. 6.1.f)</td>
   </tr>
+  <tr>
+    <td>Cálculo de la Puntuación de físico y copia de seguridad de la foto, las medidas y las puntuaciones en tu cuenta</td>
+    <td>Ejecución del contrato (KVKK, art. 5/2-c) y tu <strong>consentimiento explícito independiente</strong> (KVKK, art. 6) — se pide antes de la primera foto; si no lo das, la Puntuación de físico no está disponible y el resto de la app sigue funcionando</td>
+    <td>Art. 6.1.b (contrato) y art. 9.2.a (consentimiento explícito)</td>
+  </tr>
+  <tr>
+    <td>Revisión de la foto (cara incluida) y de las medidas dentro de PerFIT con un identificador seudónimo para mejorar la puntuación y nuestros modelos de imagen</td>
+    <td><strong>Tu consentimiento explícito independiente y opcional</strong> (KVKK, art. 6) — desmarcado por defecto; puedes retirarlo en Ajustes › Fotos. Al retirarlo, las copias se eliminan, pero no pueden quitarse de un modelo ya entrenado hasta ese día</td>
+    <td>Art. 9.2.a (consentimiento explícito) y art. 6.1.a</td>
+  </tr>
 </table>
+
+<p><strong>Sobre los datos de la Puntuación de físico.</strong> La Puntuación de físico muestra primero una pantalla informativa; solo informa y se cierra con «Entendido». El consentimiento explícito se recoge en otra pantalla, con dos casillas separadas que empiezan sin marcar y dicen cada una «Doy mi consentimiento explícito para que …»: (1) la puntuación de la foto de cuerpo y su almacenamiento en tu cuenta (necesario para que la función funcione; la copia con la cara recortada en tu dispositivo se envía para puntuarla al modelo de imagen de Google Cloud en la UE, nuestro proveedor de servicios que actúa en nuestro nombre) y (2) la revisión de la foto (cara incluida) y de las medidas dentro de PerFIT con un identificador seudónimo para mejorar la puntuación y nuestros modelos de imagen (opcional). Cuando retiras el segundo consentimiento, las copias de investigación se eliminan; sin embargo, no pueden quitarse de un modelo ya entrenado hasta ese día. La puntuación es una estimación de apariencia, no una medición de salud.</p>
 
 <p>Cuando nos basamos en el interés legítimo, nuestro interés es gestionar,
 proteger y mejorar la app; puedes oponerte a este tratamiento en cualquier
@@ -357,6 +384,7 @@ en cualquier momento; la retirada no afecta al tratamiento realizado antes.</p>
   ayudar a tu coach a orientarte. Puedes usar la app sin esta información.
   Cuando retiras tu consentimiento en Ajustes, esta información se elimina y se deja de compartir con tu coach. Tu información de lesiones no se comparte
   nunca con los coaches. El <strong>Seguimiento corporal</strong> (peso, medidas corporales y fotos del cuerpo) tiene su propio consentimiento explícito y por separado (KVKK, art. 6; RGPD, art. 9.2.a), que se pide antes de tu primer registro; si lo rechazas, no se guarda nada y el resto de las funciones de la app sigue funcionando. Puedes retirar este consentimiento cuando quieras en Ajustes → Privacidad → «Consentimiento del seguimiento corporal»; tus datos del Seguimiento corporal se eliminan entonces de este teléfono y de tu cuenta (incluidas las fotos con copia), y de tus otros dispositivos cuando se sincronizan. Si estás sin conexión, la eliminación en tu cuenta se reintenta la próxima vez que este dispositivo se sincronice con tu sesión iniciada en esa cuenta, y puede retrasarse hasta entonces. Este consentimiento es independiente del de lesiones, altura y peso anterior y no lo afecta. El último peso que introduces en el Seguimiento corporal también actualiza tu peso de perfil; si retiras el consentimiento del Seguimiento corporal, ese valor también se elimina, salvo que hayas dado el consentimiento de lesiones, altura y peso, en cuyo caso se conserva bajo ese consentimiento.</p>
+  <p><strong>Sobre los datos de la conexión con Salud.</strong> Conectar con Apple Salud o Health Connect es opcional y no requiere cuenta. Al conectar, PerFIT, solo con los permisos que concedes, (1) escribe tus entrenamientos completados como «Entrenamiento de fuerza» y el peso que introduces en el Seguimiento corporal en Apple Salud / Health Connect, y (2) lee el resumen de pulso medio y máximo y de energía activa (kcal) durante tu entrenamiento. Los valores leídos se guardan primero solo en tu dispositivo. Si has iniciado sesión con una cuenta, se pide una vez, en una sola pantalla, un consentimiento explícito y por separado (KVKK, art. 6; RGPD, art. 9.2.a) al conectar con Salud: si aceptas, tus resúmenes de pulso y calorías se guardan en tu cuenta en la UE (<code>europe-west1</code>) y vuelven cuando cambies de teléfono. Solo tú puedes ver estos resúmenes; tus amigos, tu coach y otros usuarios no pueden, no se añaden al registro del entrenamiento, no se usan para publicidad ni analítica y no se comparten con terceros. Si no aceptas, los resúmenes se quedan solo en tu dispositivo y la conexión funciona igual. Puedes retirar este consentimiento en cualquier momento con el interruptor «Guardar resúmenes en mi cuenta» de la página de la conexión con Salud; al retirarlo se eliminan los resúmenes de la nube (los resúmenes de tu dispositivo se quedan y la copia se detiene en tus otros dispositivos). Este consentimiento es independiente del consentimiento del Seguimiento corporal y de tus demás consentimientos. No importamos tu peso de Apple Salud ni de Health Connect a PerFIT. Los registros que PerFIT escribió en Salud permanecen allí aunque te desconectes; puedes eliminarlos en la app Salud. En el uso como invitado no se envía ningún resumen de salud a la nube.</p>
 </div>
 
 <h3>2.4 Destinatarios y proveedores de servicios</h3>
@@ -386,6 +414,11 @@ funcione. Actúan como encargados del tratamiento conforme a sus condiciones de 
     <td>RevenueCat, Inc. (EE. UU.)</td>
     <td>Verificación y sincronización del estado de tu suscripción</td>
     <td>Identificador de tu cuenta PerFIT (seudónimo; antes de iniciar sesión, un identificador anónimo aleatorio), datos de transacción/recibo de la tienda y estado de la suscripción; tu correo electrónico no se envía a RevenueCat</td>
+  </tr>
+  <tr>
+    <td>Google Cloud (modelo de imagen, UE)</td>
+    <td>Puntuación de imagen para la Puntuación de físico</td>
+    <td>Copia de la foto con la cara recortada en tu dispositivo; allí no se guarda ni se usa para entrenar el modelo. Ningún otro tercero la recibe</td>
   </tr>
 </table>
 
@@ -437,12 +470,15 @@ del apartado 2.1.</p>
 
 <p>Usar la app con una cuenta requiere una transferencia a Firebase; si no quieres hacerla, puedes usar el <strong>modo invitado</strong>. Los registros de entrenamiento y perfil que guardes en este modo no se sincronizan con una cuenta PerFIT. Cuando la medición de uso está activada, pueden tratarse eventos resumidos como la duración del entrenamiento y el número de series sin un identificador de usuario de Firebase, junto con identificadores de instalación/dispositivo de Analytics y una región geográfica aproximada derivada de la dirección IP. Según los ajustes de notificaciones, también pueden enviarse un token de FCM y registros de errores y fallos. RevenueCat usa un identificador anónimo aleatorio para comprobar el estado de la suscripción. Estos identificadores técnicos no son tu nombre ni tu correo electrónico, pero eso no significa que los datos no estén vinculados a ningún identificador.</p>
 
+<p>Para la Puntuación de físico, la copia con la cara recortada en tu dispositivo se envía para puntuarla a un modelo de imagen de Google Cloud en la UE; esta transferencia fuera de Turquía también se basa en las cláusulas contractuales tipo descritas arriba. La copia no se guarda allí ni se usa para entrenar el modelo; la foto no se comparte con otros terceros, no se vende ni se usa en publicidad o marketing.</p>
+
 <h3 id="hesap-silme">2.6 Conservación y eliminación de tu cuenta</h3>
 
 <ul>
   <li>Tus datos se conservan <strong>mientras tu cuenta esté abierta.</strong></li>
   <li><strong>Los registros que eliminas</strong> (entrenamientos, mediciones corporales y ajustes del Programa inteligente; los archivos de foto siguen la regla de abajo) se quitan inmediatamente de las listas visibles de tu dispositivo; una exportación de datos no incluye registros eliminados. El registro del servidor de tu cuenta entra en un periodo de conservación de 30 días para la sincronización. La política de PerFIT prevé su eliminación física al terminar ese periodo. La limpieza permanente automática de estos registros no está activa actualmente, por lo que la conservación puede prolongarse hasta que se elimine el registro. Para solicitar una eliminación, contáctanos en la dirección del apartado 2.1; no prometemos una limpieza automática ni un plazo fijo de finalización.</li>
   <li><strong>Tus datos del Seguimiento corporal</strong> (incluidas las fotos con copia) se conservan hasta que retires tu consentimiento del Seguimiento corporal o elimines el registro; la retirada inicia su eliminación del dispositivo y de la cuenta. Las copias en la nube de <strong>tus fotos de entrenamiento y de Seguimiento corporal con copia</strong> se eliminan cuando la eliminación de la foto, el entrenamiento o la entrada se sincroniza correctamente; el registro técnico del servidor que marca la foto como eliminada sigue la política de 30 días anterior. La eliminación de la cuenta inicia la eliminación de las copias de fotos; la política de PerFIT prevé completarla en un plazo de 30 días. Un error técnico o un nuevo intento puede prolongar ese plazo; si ocurre, contáctanos en la dirección del apartado 2.1.</li>
+  <li><strong>Tus resúmenes de pulso y calorías de la conexión con Salud</strong> (si se guardaron en tu cuenta) se conservan hasta que retires el consentimiento, elimines el entrenamiento o elimines tu cuenta; al retirar el consentimiento se eliminan los resúmenes de la nube, y al eliminar un entrenamiento se eliminan de la nube los valores de su resumen (solo queda una marca de eliminación sin valores, que sigue la política de 30 días anterior).</li>
   <li>Cuando eliminas tu cuenta, comienza la eliminación de tus datos de perfil, entrenamiento y conexiones; la política de PerFIT prevé completar la eliminación definitiva <strong>en un plazo de 30 días.</strong> Un error técnico o un nuevo intento puede prolongar ese plazo; si ocurre, contáctanos en la dirección del apartado 2.1.</li>
   <li><strong>Registro de RevenueCat:</strong> eliminar tu cuenta PerFIT en la app desvincula de la cuenta la identidad del SDK de RevenueCat en este dispositivo; no elimina automáticamente el registro de cliente/suscriptor en los servidores de RevenueCat ni cancela la suscripción de la tienda. RevenueCat o la tienda pueden conservar datos de transacciones, recibos y suscripciones conforme a sus propias políticas y obligaciones legales. Para solicitar algo sobre esos registros del proveedor, contáctanos en la dirección del apartado 2.1; no prometemos un plazo fijo para un proceso del proveedor o de la tienda.</li>
   <li>Cuando se libera tu nombre de usuario o se elimina tu cuenta, el nombre
@@ -457,6 +493,7 @@ del apartado 2.1.</p>
   <li>Los datos que la ley obliga a conservar (por ejemplo, registros de
       facturas y contables) se conservan durante los plazos legales
       correspondientes.</li>
+<li><strong>Tus datos de la Puntuación de físico</strong> (foto, medidas, puntuaciones) se conservan en tu cuenta mientras la cuenta esté abierta o hasta que los elimines. Las <strong>copias de investigación</strong> (solo si diste un permiso aparte) se conservan 24 meses como máximo; se eliminan de inmediato cuando retiras el permiso en Ajustes › Fotos o eliminas tu cuenta, pero no pueden quitarse de un modelo ya entrenado hasta ese día.</li>
 </ul>
 
 <p>Puedes eliminar tu cuenta desde la propia app: <strong>Perfil → Ajustes →
